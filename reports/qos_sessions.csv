@@ -1,0 +1,7 @@
+No,Lokasi,Sesi,Waktu,Download (Mbps),Upload (Mbps),Throughput Avg (Mbps),Latency (ms),Jitter (ms),Packet Loss (%),Idx Throughput,Idx PL,Idx Delay,Idx Jitter,Avg Indeks
+1,Ruang Guru,Jam Sibuk,2026-05-16 01:22:35,2.08,26.76,14.42,13.91,2.95,3.64,1,3,4,4,3.0
+2,Ruang Guru,Jam Sepi,2026-05-16 01:23:05,8.33,28.58,18.45,14.25,3.0,0.0,1,4,4,4,3.25
+3,Lab. Komputer,Jam Sibuk,2026-05-16 01:23:32,8.91,32.56,20.73,118.21,315.06,0.0,1,4,4,1,2.5
+4,Lab. Komputer,Jam Sepi,2026-05-16 01:24:02,6.99,32.49,19.74,14.5,2.79,0.0,1,4,4,4,3.25
+5,Ruang Kelas Blok A,Jam Sibuk,2026-05-16 01:24:35,10.34,32.25,21.3,12.92,0.54,0.0,1,4,4,4,3.25
+6,Ruang Kelas Blok A,Jam Sepi,2026-05-16 01:24:53,11.26,34.0,22.63,13.74,2.21,0.0,1,4,4,4,3.25
